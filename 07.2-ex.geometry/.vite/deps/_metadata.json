@@ -1,0 +1,23 @@
+{
+  "hash": "8b3bdc5a",
+  "browserHash": "31432990",
+  "optimized": {
+    "three": {
+      "src": "../../node_modules/three/build/three.module.js",
+      "file": "three.js",
+      "fileHash": "1c7fc0ce",
+      "needsInterop": false
+    },
+    "three/examples/jsm/controls/OrbitControls.js": {
+      "src": "../../node_modules/three/examples/jsm/controls/OrbitControls.js",
+      "file": "three_examples_jsm_controls_OrbitControls__js.js",
+      "fileHash": "ae960a4e",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-MBJWT6B4": {
+      "file": "chunk-MBJWT6B4.js"
+    }
+  }
+}
